@@ -1,0 +1,7 @@
+- Download
+- Import 
+- Copy animation data
+- single user 
+- delete import
+- export
+- xcode
